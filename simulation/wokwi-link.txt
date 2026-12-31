@@ -1,0 +1,11 @@
+Project: Dual LED Blinking System Using Arduino Uno
+
+Wokwi Simulation:
+https://wokwi.com/projects/484936546192258049
+
+Description:
+Two LEDs blink independently using millis()
+without using delay() in the main loop.
+
+LED 1: 1 second interval
+LED 2: 2 second interval
